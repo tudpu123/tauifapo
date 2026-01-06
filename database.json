@@ -1,0 +1,825 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "123",
+      "password": "123456",
+      "balance": 1217,
+      "created_at": "2026-01-06T11:58:40.414Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "order_no": "ORD1767700731611HKXQGFFK8",
+      "user_id": 1,
+      "platform": "douyin",
+      "quantity": 1,
+      "price": 0.3,
+      "status": "pending",
+      "tx_hash": null,
+      "created_at": "2026-01-06T11:58:51.611Z"
+    },
+    {
+      "id": 2,
+      "order_no": "ORD1767700747251GOLH01OJ3",
+      "user_id": 1,
+      "platform": "douyin",
+      "quantity": 1,
+      "price": 0.3,
+      "status": "completed",
+      "tx_hash": "1213",
+      "created_at": "2026-01-06T11:59:07.251Z"
+    },
+    {
+      "id": 3,
+      "order_no": "ORD17677007650794IJ2D7T87",
+      "user_id": 1,
+      "platform": "douyin",
+      "quantity": 10,
+      "price": 3,
+      "status": "completed",
+      "tx_hash": "改色大概",
+      "created_at": "2026-01-06T11:59:25.079Z"
+    },
+    {
+      "id": 4,
+      "order_no": "ORD1767701216357M5XYXHF8N",
+      "user_id": 1,
+      "platform": "xiaohongshu",
+      "quantity": 10,
+      "price": 5,
+      "status": "completed",
+      "tx_hash": "123",
+      "created_at": "2026-01-06T12:06:56.357Z"
+    },
+    {
+      "id": 5,
+      "order_no": "ORD1767701248226CIAAKP4IV",
+      "user_id": 1,
+      "platform": "xiaohongshu",
+      "quantity": 10,
+      "price": 5,
+      "status": "completed",
+      "tx_hash": "1",
+      "created_at": "2026-01-06T12:07:28.226Z"
+    },
+    {
+      "id": 6,
+      "order_no": "ORD1767701310137V0UYKDUZ9",
+      "user_id": 1,
+      "platform": "momo",
+      "quantity": 100,
+      "price": 35,
+      "status": "completed",
+      "tx_hash": "1",
+      "created_at": "2026-01-06T12:08:30.137Z"
+    }
+  ],
+  "sms_codes": [
+    {
+      "id": 1,
+      "phone": "13800138001",
+      "platform": "xiaohongshu",
+      "code": "193959",
+      "created_at": "2026-01-06T11:59:14.426Z"
+    },
+    {
+      "id": 2,
+      "phone": "15000150007",
+      "platform": "alipay",
+      "code": "228300",
+      "created_at": "2026-01-06T11:59:19.459Z"
+    },
+    {
+      "id": 3,
+      "phone": "15000150007",
+      "platform": "alipay",
+      "code": "141739",
+      "created_at": "2026-01-06T11:59:19.882Z"
+    },
+    {
+      "id": 4,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "412550",
+      "created_at": "2026-01-06T12:01:52.235Z"
+    },
+    {
+      "id": 5,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "452432",
+      "created_at": "2026-01-06T12:01:53.145Z"
+    },
+    {
+      "id": 6,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "964091",
+      "created_at": "2026-01-06T12:01:53.442Z"
+    },
+    {
+      "id": 7,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "517995",
+      "created_at": "2026-01-06T12:01:53.667Z"
+    },
+    {
+      "id": 8,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "340514",
+      "created_at": "2026-01-06T12:01:53.840Z"
+    },
+    {
+      "id": 9,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "512903",
+      "created_at": "2026-01-06T12:01:53.990Z"
+    },
+    {
+      "id": 10,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "513531",
+      "created_at": "2026-01-06T12:01:54.144Z"
+    },
+    {
+      "id": 11,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "348433",
+      "created_at": "2026-01-06T12:01:54.283Z"
+    },
+    {
+      "id": 12,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "149287",
+      "created_at": "2026-01-06T12:01:54.431Z"
+    },
+    {
+      "id": 13,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "995255",
+      "created_at": "2026-01-06T12:01:54.716Z"
+    },
+    {
+      "id": 14,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "302535",
+      "created_at": "2026-01-06T12:01:54.887Z"
+    },
+    {
+      "id": 15,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "533197",
+      "created_at": "2026-01-06T12:01:55.040Z"
+    },
+    {
+      "id": 16,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "992261",
+      "created_at": "2026-01-06T12:01:55.209Z"
+    },
+    {
+      "id": 17,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "100247",
+      "created_at": "2026-01-06T12:01:55.374Z"
+    },
+    {
+      "id": 18,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "458267",
+      "created_at": "2026-01-06T12:01:55.665Z"
+    },
+    {
+      "id": 19,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "141354",
+      "created_at": "2026-01-06T12:01:55.856Z"
+    },
+    {
+      "id": 20,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "426654",
+      "created_at": "2026-01-06T12:01:55.996Z"
+    },
+    {
+      "id": 21,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "621190",
+      "created_at": "2026-01-06T12:01:56.175Z"
+    },
+    {
+      "id": 22,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "922599",
+      "created_at": "2026-01-06T12:01:56.340Z"
+    },
+    {
+      "id": 23,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "535477",
+      "created_at": "2026-01-06T12:01:56.509Z"
+    },
+    {
+      "id": 24,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "760738",
+      "created_at": "2026-01-06T12:01:56.685Z"
+    },
+    {
+      "id": 25,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "945574",
+      "created_at": "2026-01-06T12:01:56.828Z"
+    },
+    {
+      "id": 26,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "366144",
+      "created_at": "2026-01-06T12:01:56.988Z"
+    },
+    {
+      "id": 27,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "133441",
+      "created_at": "2026-01-06T12:01:57.255Z"
+    },
+    {
+      "id": 28,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "750474",
+      "created_at": "2026-01-06T12:01:57.416Z"
+    },
+    {
+      "id": 29,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "190047",
+      "created_at": "2026-01-06T12:01:57.601Z"
+    },
+    {
+      "id": 30,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "304426",
+      "created_at": "2026-01-06T12:01:57.781Z"
+    },
+    {
+      "id": 31,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "143427",
+      "created_at": "2026-01-06T12:01:57.909Z"
+    },
+    {
+      "id": 32,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "242672",
+      "created_at": "2026-01-06T12:01:58.097Z"
+    },
+    {
+      "id": 33,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "479464",
+      "created_at": "2026-01-06T12:01:58.280Z"
+    },
+    {
+      "id": 34,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "602293",
+      "created_at": "2026-01-06T12:01:58.569Z"
+    },
+    {
+      "id": 35,
+      "phone": "13800138006",
+      "platform": "momo",
+      "code": "362901",
+      "created_at": "2026-01-06T12:01:58.734Z"
+    },
+    {
+      "id": 36,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "362479",
+      "created_at": "2026-01-06T12:01:58.893Z"
+    },
+    {
+      "id": 37,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "672698",
+      "created_at": "2026-01-06T12:01:59.075Z"
+    },
+    {
+      "id": 38,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "221938",
+      "created_at": "2026-01-06T12:01:59.381Z"
+    },
+    {
+      "id": 39,
+      "phone": "13900139007",
+      "platform": "momo",
+      "code": "747386",
+      "created_at": "2026-01-06T12:01:59.566Z"
+    },
+    {
+      "id": 40,
+      "phone": "15000150008",
+      "platform": "momo",
+      "code": "165455",
+      "created_at": "2026-01-06T12:01:59.730Z"
+    },
+    {
+      "id": 41,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "886861",
+      "created_at": "2026-01-06T12:02:01.574Z"
+    },
+    {
+      "id": 42,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "787280",
+      "created_at": "2026-01-06T12:02:01.773Z"
+    },
+    {
+      "id": 43,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "283305",
+      "created_at": "2026-01-06T12:02:01.919Z"
+    },
+    {
+      "id": 44,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "527360",
+      "created_at": "2026-01-06T12:02:02.071Z"
+    },
+    {
+      "id": 45,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "797487",
+      "created_at": "2026-01-06T12:02:02.252Z"
+    },
+    {
+      "id": 46,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "247512",
+      "created_at": "2026-01-06T12:02:02.450Z"
+    },
+    {
+      "id": 47,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "523498",
+      "created_at": "2026-01-06T12:02:02.624Z"
+    },
+    {
+      "id": 48,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "254625",
+      "created_at": "2026-01-06T12:02:02.774Z"
+    },
+    {
+      "id": 49,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "777274",
+      "created_at": "2026-01-06T12:02:03.071Z"
+    },
+    {
+      "id": 50,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "578520",
+      "created_at": "2026-01-06T12:02:03.240Z"
+    },
+    {
+      "id": 51,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "834314",
+      "created_at": "2026-01-06T12:02:03.406Z"
+    },
+    {
+      "id": 52,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "566362",
+      "created_at": "2026-01-06T12:02:03.558Z"
+    },
+    {
+      "id": 53,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "887468",
+      "created_at": "2026-01-06T12:02:03.868Z"
+    },
+    {
+      "id": 54,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "717188",
+      "created_at": "2026-01-06T12:02:04.058Z"
+    },
+    {
+      "id": 55,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "938133",
+      "created_at": "2026-01-06T12:02:04.217Z"
+    },
+    {
+      "id": 56,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "301787",
+      "created_at": "2026-01-06T12:02:04.444Z"
+    },
+    {
+      "id": 57,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "637132",
+      "created_at": "2026-01-06T12:02:04.641Z"
+    },
+    {
+      "id": 58,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "365370",
+      "created_at": "2026-01-06T12:02:04.866Z"
+    },
+    {
+      "id": 59,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "775542",
+      "created_at": "2026-01-06T12:02:05.051Z"
+    },
+    {
+      "id": 60,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "272613",
+      "created_at": "2026-01-06T12:02:05.221Z"
+    },
+    {
+      "id": 61,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "860911",
+      "created_at": "2026-01-06T12:02:05.423Z"
+    },
+    {
+      "id": 62,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "437113",
+      "created_at": "2026-01-06T12:02:05.640Z"
+    },
+    {
+      "id": 63,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "759962",
+      "created_at": "2026-01-06T12:02:05.855Z"
+    },
+    {
+      "id": 64,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "309835",
+      "created_at": "2026-01-06T12:02:06.059Z"
+    },
+    {
+      "id": 65,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "966138",
+      "created_at": "2026-01-06T12:02:06.245Z"
+    },
+    {
+      "id": 66,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "980650",
+      "created_at": "2026-01-06T12:02:06.437Z"
+    },
+    {
+      "id": 67,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "408280",
+      "created_at": "2026-01-06T12:02:06.657Z"
+    },
+    {
+      "id": 68,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "303589",
+      "created_at": "2026-01-06T12:02:06.863Z"
+    },
+    {
+      "id": 69,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "512424",
+      "created_at": "2026-01-06T12:02:07.081Z"
+    },
+    {
+      "id": 70,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "979218",
+      "created_at": "2026-01-06T12:02:07.270Z"
+    },
+    {
+      "id": 71,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "573277",
+      "created_at": "2026-01-06T12:02:07.477Z"
+    },
+    {
+      "id": 72,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "198550",
+      "created_at": "2026-01-06T12:02:07.666Z"
+    },
+    {
+      "id": 73,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "109911",
+      "created_at": "2026-01-06T12:02:07.870Z"
+    },
+    {
+      "id": 74,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "175212",
+      "created_at": "2026-01-06T12:02:08.062Z"
+    },
+    {
+      "id": 75,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "504385",
+      "created_at": "2026-01-06T12:02:08.307Z"
+    },
+    {
+      "id": 76,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "498287",
+      "created_at": "2026-01-06T12:02:08.499Z"
+    },
+    {
+      "id": 77,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "863562",
+      "created_at": "2026-01-06T12:02:08.693Z"
+    },
+    {
+      "id": 78,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "492293",
+      "created_at": "2026-01-06T12:02:08.861Z"
+    },
+    {
+      "id": 79,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "375524",
+      "created_at": "2026-01-06T12:02:09.035Z"
+    },
+    {
+      "id": 80,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "853115",
+      "created_at": "2026-01-06T12:02:09.210Z"
+    },
+    {
+      "id": 81,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "982541",
+      "created_at": "2026-01-06T12:02:09.365Z"
+    },
+    {
+      "id": 82,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "270159",
+      "created_at": "2026-01-06T12:02:09.608Z"
+    },
+    {
+      "id": 83,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "935377",
+      "created_at": "2026-01-06T12:02:09.771Z"
+    },
+    {
+      "id": 84,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "356224",
+      "created_at": "2026-01-06T12:02:09.948Z"
+    },
+    {
+      "id": 85,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "597062",
+      "created_at": "2026-01-06T12:02:10.142Z"
+    },
+    {
+      "id": 86,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "624874",
+      "created_at": "2026-01-06T12:02:10.341Z"
+    },
+    {
+      "id": 87,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "654322",
+      "created_at": "2026-01-06T12:02:10.553Z"
+    },
+    {
+      "id": 88,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "993686",
+      "created_at": "2026-01-06T12:02:10.766Z"
+    },
+    {
+      "id": 89,
+      "phone": "13800138002",
+      "platform": "douyin",
+      "code": "854800",
+      "created_at": "2026-01-06T12:02:10.945Z"
+    },
+    {
+      "id": 90,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "925268",
+      "created_at": "2026-01-06T12:02:11.133Z"
+    },
+    {
+      "id": 91,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "882242",
+      "created_at": "2026-01-06T12:02:11.304Z"
+    },
+    {
+      "id": 92,
+      "phone": "15000150004",
+      "platform": "douyin",
+      "code": "438421",
+      "created_at": "2026-01-06T12:02:11.544Z"
+    },
+    {
+      "id": 93,
+      "phone": "13900139003",
+      "platform": "douyin",
+      "code": "212677",
+      "created_at": "2026-01-06T12:02:11.805Z"
+    }
+  ],
+  "platforms": [
+    {
+      "id": 1,
+      "name": "xiaohongshu",
+      "display_name": "小红书",
+      "price_per_sms": 0.5,
+      "icon": "📕",
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "name": "douyin",
+      "display_name": "抖音",
+      "price_per_sms": 0.3,
+      "icon": "🎵",
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "name": "kuaishou",
+      "display_name": "快手",
+      "price_per_sms": 0.3,
+      "icon": "📱",
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "name": "wechat",
+      "display_name": "微信",
+      "price_per_sms": 0.4,
+      "icon": "💬",
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "name": "alipay",
+      "display_name": "支付宝",
+      "price_per_sms": 0.4,
+      "icon": "💰",
+      "is_active": 1
+    },
+    {
+      "id": 6,
+      "name": "momo",
+      "display_name": "陌陌",
+      "price_per_sms": 0.35,
+      "icon": "👥",
+      "is_active": 1
+    }
+  ],
+  "user_platforms": [],
+  "user_balance_log": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "amount": 10,
+      "type": "order",
+      "description": "订单 ORD1767700747251GOLH01OJ3 完成，获得短信条数",
+      "created_at": "2026-01-06T11:59:08.611Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "amount": 100,
+      "type": "order",
+      "description": "订单 ORD17677007650794IJ2D7T87 完成，获得短信条数",
+      "created_at": "2026-01-06T11:59:27.500Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "amount": 100,
+      "type": "order",
+      "description": "订单 ORD1767701216357M5XYXHF8N 完成，获得短信条数",
+      "created_at": "2026-01-06T12:06:59.406Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "amount": 100,
+      "type": "order",
+      "description": "订单 ORD1767701248226CIAAKP4IV 完成，获得短信条数",
+      "created_at": "2026-01-06T12:07:29.766Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "amount": 1000,
+      "type": "order",
+      "description": "订单 ORD1767701310137V0UYKDUZ9 完成，获得短信条数",
+      "created_at": "2026-01-06T12:08:31.319Z"
+    }
+  ]
+}
